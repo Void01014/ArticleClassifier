@@ -7,3 +7,13 @@ python-dotenv
 # RNN/LSTM models (includes tf.keras) and training visualization
 tensorflow>=2.16  # Keras 3: .keras saving / TextVectorization behaviour
 tensorboard
+
+# Exploratory analysis and plots
+matplotlib
+seaborn
+wordcloud
+
+# Notebook development
+jupyterlab
+ipykernel
+ipython
